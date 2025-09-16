@@ -45,4 +45,10 @@ Step 1- ![alt text](step1.png)
 step2 - 
 shadcn - tailwind css library
 npx shadcn@latest init
-create component folder
+
+Header.jsx -> logoipsum website used for - logo used in page
+
+Hero.jsx -> HyperUI library - prebuilt components of Tailwind CSS used for Hero page
+
+clerk - clerk is used for authentication service . Create account in clerk to use it for free
+INSTALLATION - npm install @clerk/nextjs
