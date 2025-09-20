@@ -52,3 +52,10 @@ Hero.jsx -> HyperUI library - prebuilt components of Tailwind CSS used for Hero 
 
 clerk - clerk is used for authentication service . Create account in clerk to use it for free
 INSTALLATION - npm install @clerk/nextjs
+
+SideNav -> Luicide library used for icons automatically gets installed with shadcn lib.
+
+Backend ------
+Postgres SQL  --  database
+Drizzle ORM   --  alternate to prisma , Drizzle make req to pull and push data
+Neon - Serverless Postgres SQL 
