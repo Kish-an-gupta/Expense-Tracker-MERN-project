@@ -59,3 +59,9 @@ Backend ------
 Postgres SQL  --  database
 Drizzle ORM   --  alternate to prisma , Drizzle make req to pull and push data
 Neon - Serverless Postgres SQL 
+
+
+NOTE - If any problem then store the env file url of database in dbConfig.jsx file in process.env.databse_url.  replace the database url link with env file heading of databse url in drizzle.config.js
+
+
+Shadcn-component - Dialoginstalled, sonner Installed

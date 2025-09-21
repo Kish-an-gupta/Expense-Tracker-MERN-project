@@ -13,7 +13,7 @@ function DashboardLayout({ children }) {
   const router = useRouter();
 
   useEffect(() => {
-    if (user) checkUserBudgets();
+    user&&checkUserBudgets();
   }, [user]);
 
   const checkUserBudgets = async () => {
@@ -24,7 +24,7 @@ function DashboardLayout({ children }) {
 
     console.log(result);
 
-    if (result?.length === 0) {
+    if (result?.length == 0) {
       router.replace('/dashboard/budgets'); 
     }
   };
