@@ -1,5 +1,5 @@
 import React from 'react'
-import Budgetlist from './_components/Budgetlist'
+import Budgetlist from './_components/BudgetList'
 
 function budgets() {
   return (

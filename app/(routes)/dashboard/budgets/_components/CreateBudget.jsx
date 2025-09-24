@@ -2,8 +2,10 @@
 import React, { useState } from 'react'
 import {      // from shadcn dialog components
   Dialog,
+  DialogClose,
   DialogContent,
   DialogDescription,
+  DialogFooter,
   DialogHeader,
   DialogTitle,
   DialogTrigger,
@@ -92,13 +94,19 @@ function CreateBudget() {
                                 />
                             </div>
 
-                            <Button 
-                                disabled={!(name && amount)}
-                                onClick={()=>onCreateBudget()} 
-                            className="mt-5 w-full">Create Budget</Button>
+                            
                         </div>
                     </DialogDescription>
                 </DialogHeader>
+                    <DialogFooter className="sm:justify-start">
+                        <DialogClose asChild>
+                            <Button disabled={!(name && amount)}
+                                    onClick={()=>onCreateBudget()} 
+                                className="mt-5 w-full">
+                                    Create Budget
+                            </Button>
+                        </DialogClose>
+                </DialogFooter>
             </DialogContent>
         </Dialog>
     </div>
