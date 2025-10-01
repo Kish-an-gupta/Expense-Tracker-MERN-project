@@ -18,7 +18,7 @@ import { useUser } from '@clerk/nextjs';
 import { db } from '@/utils/dbConfig';
 import { toast } from 'sonner';
 
-function CreateBudget() {
+function CreateBudget({refreshData}) {
 
     const [emojiIcon, setEmojiIcon] =useState('😊');
     const [openEmojiPicker, setOpenEmojiPicker] = useState(false);
@@ -39,7 +39,8 @@ function CreateBudget() {
         }).returning({ id: Budgets.id }); // ✅ correct alias
 
         if (result.length > 0) {
-        toast.success("New Budget Created successfully!");
+            refreshData(); // Refresh data after insertion
+            toast.success("New Budget Created successfully!");
         }
     } catch (error) {
         console.error("DB Insert Error:", error);
@@ -72,7 +73,7 @@ function CreateBudget() {
                                 {emojiIcon}
                                 </Button>
                               {openEmojiPicker && (
-                                <div className="absolute z-50">
+                                <div className="absolute z-20">
                                 <EmojiPicker
                                     onEmojiClick={(e) => {
                                     setEmojiIcon(e.emoji);
