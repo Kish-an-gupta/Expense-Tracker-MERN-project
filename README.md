@@ -66,6 +66,8 @@ NOTE - If any problem then store the env file url of database in dbConfig.jsx fi
 
 Shadcn-component - Dialoginstalled, sonner Installed
 
+Library - npm i moment -> installed . This library is basically to format the date according to the need
+
 
 /*******************//****/****/****/****/*
 see for error near about 2hr 2min
@@ -90,3 +92,4 @@ see for error near about 2hr 2min
 Running the code
 open terminal1 - npm run dev   
 terminal 2 - npm run db:studio  -> to see database where data stored 
+
