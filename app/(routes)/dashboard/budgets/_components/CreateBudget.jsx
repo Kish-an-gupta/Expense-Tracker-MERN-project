@@ -51,6 +51,7 @@ function CreateBudget({refreshData}) {
   return (
     <div>
         {/* Dialog componet of shadcn is used */}
+
         <Dialog>  
             <DialogTrigger asChild>
                 <div
@@ -105,13 +106,15 @@ function CreateBudget({refreshData}) {
                         <DialogClose asChild>
                             <Button disabled={!(name && amount)}
                                     onClick={()=>onCreateBudget()} 
-                                className="mt-5 w-full">
+                                className="mt-5 w-full cursor-pointer">
                                     Create Budget
                             </Button>
                         </DialogClose>
                 </DialogFooter>
             </DialogContent>
         </Dialog>
+
+        
     </div>
   )
 }
