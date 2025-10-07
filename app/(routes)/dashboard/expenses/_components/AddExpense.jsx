@@ -2,6 +2,7 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { db } from "@/utils/dbConfig";
 import { Budgets, Expenses } from "@/utils/schema";
+import { Loader } from "lucide-react";
 import moment from "moment";
 import React, { useState } from "react";
 import { toast } from "sonner";
@@ -10,8 +11,14 @@ function AddExpense({budgetId,user,refreshData}) {
 
     const [name,setName]= useState();
     const [amount,setAmount]= useState();
+    const [loading,setLoading]= useState(false);
+
+    /**
+     * Used to add New Expense
+     */
 
     const addNewExpense=async()=>{
+      setLoading(true)
         const result= await db.insert(Expenses).values({
             name: name,
             amount: amount,
@@ -22,9 +29,11 @@ function AddExpense({budgetId,user,refreshData}) {
         setAmount("");
         setName("");
         if(result){
+          setLoading(false)
             refreshData();
             toast.success("New Expense Added Successfully!");
         }
+        setLoading(false);
     };
   return (
     <div className="border p-5 rounded-lg">
@@ -45,9 +54,13 @@ function AddExpense({budgetId,user,refreshData}) {
           onChange={(e) => setAmount(e.target.value)}
         />
       </div>
-      <Button disabled={!(name&&amount)} 
+      <Button disabled={!(name && amount) || loading} 
       onClick={()=>addNewExpense()}
-      className="mt-3 w-full">Add New Expense</Button>
+      className="mt-3 w-full cursor-pointer">
+        {loading?
+        <Loader className="animate-spin" />:"Add New Expense"  
+      }
+        </Button>
     </div>
   );
 }
