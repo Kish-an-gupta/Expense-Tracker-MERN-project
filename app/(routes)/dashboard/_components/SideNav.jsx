@@ -42,7 +42,7 @@ function SideNav() {
   }, [path])
 
   return (
-    <div className="h-screen p-5 border shadow-sm flex flex-col">
+    <div className="h-screen hidden md:flex p-5 border shadow-sm flex-col">
       {/* Logo */}
       <Image className='ml-10' src="/logo.svg" alt="logo" height={40} width={60} />
 

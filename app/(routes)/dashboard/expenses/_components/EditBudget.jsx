@@ -108,7 +108,7 @@ function EditBudget({budgetInfo, refreshData}) {
           <DialogFooter className="sm:justify-start">
             <DialogClose asChild>
               <Button
-                disabled={!(name || amount)}
+                disabled={!(name && amount)}
                 onClick={() => onUpdateBudget()}
                 className="mt-5 w-full cursor-pointer"
               >
