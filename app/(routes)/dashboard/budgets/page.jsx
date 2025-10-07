@@ -1,7 +1,7 @@
 import React from 'react'
 import BudgetList from './_components/BudgetList'
 
-function budgets() {
+function Budgets() {
   return (
     <div className='p-10'>
         <h2 className='font-bold text-3xl '>
@@ -11,4 +11,4 @@ function budgets() {
   )
 }
 
-export default budgets
+export default Budgets
