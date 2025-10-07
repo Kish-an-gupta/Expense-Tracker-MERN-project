@@ -18,6 +18,9 @@ function AddExpense({budgetId,user,refreshData}) {
             budgetId: budgetId,
             createdAt: moment().format("DD/MM/YYYY")
         }).returning({insertedId:Budgets.id});
+
+        setAmount("");
+        setName("");
         if(result){
             refreshData();
             toast.success("New Expense Added Successfully!");
@@ -30,6 +33,7 @@ function AddExpense({budgetId,user,refreshData}) {
         <h2 className="text-black font-md my-1 ">Expense Name</h2>
         <Input
           placeholder="e.g Car Service"
+          value={name}
           onChange={(e) => setName(e.target.value)}
         />
       </div>
@@ -37,6 +41,7 @@ function AddExpense({budgetId,user,refreshData}) {
         <h2 className="text-black font-md my-1 ">Expense Amount</h2>
         <Input
           placeholder="e.g 10000"
+          value={amount}
           onChange={(e) => setAmount(e.target.value)}
         />
       </div>

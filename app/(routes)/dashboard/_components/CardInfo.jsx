@@ -6,7 +6,7 @@ function CardInfo({budgetList}) {
 
     const [totalBudget, setTotalBudget]= useState(0);
     const [totalSpend, setTotalSpend]= useState(0);
-    const [totalItem, setTotalItem]= useState(0);
+    
 
     useEffect(() => {
         if (budgetList) CalculateCardInfo();
@@ -16,16 +16,16 @@ function CardInfo({budgetList}) {
          console.log(budgetList);
          let totalbudget_=0;
          let totalSpend_=0;
-         let totalItem_=0; 
+        
 
          budgetList.forEach(element => {
              totalbudget_ +=parseInt(element.amount);
              totalSpend_ +=element.totalSpend;
-             totalItem_ +=element.totalItem;
+             
          });
          setTotalBudget(totalbudget_);
          setTotalSpend(totalSpend_);
-         setTotalItem(totalItem_);
+         
 
      }
 
@@ -51,7 +51,7 @@ function CardInfo({budgetList}) {
         <div className='p-7 border rounded-lg flex items-center justify-between'>
             <div>
                 <h2 className='text-sm'>No. Of Budget</h2>
-                <h2 className='font-bold text-2xl'>{totalItem}</h2>
+                <h2 className='font-bold text-2xl'>{budgetList?.length}</h2>
             </div>
             <Wallet
             className='bg-primary p-3 h-12 w-12 rounded-full text-white' />

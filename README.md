@@ -66,7 +66,9 @@ NOTE - If any problem then store the env file url of database in dbConfig.jsx fi
 
 Shadcn-component - Dialoginstalled, sonner Installed
 
-Library - npm i moment -> installed . This library is basically to format the date according to the need
+Moment Library - npm i moment -> installed . This library is basically to format the date according to the need
+
+Recharts Library - npm i recharts -> library used to draw charts like bar chart, line chart, etc.
 
 
 /*******************//****/****/****/****/*
