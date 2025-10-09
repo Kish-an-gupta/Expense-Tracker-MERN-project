@@ -6,7 +6,6 @@ import Image from "next/image";
 import React from "react";
 import { useUser, UserButton } from "@clerk/nextjs";
 import Link from "next/link";
-import { Wallet } from "lucide-react";
 
 function Header() {
   const { user, isSignedIn } = useUser();
