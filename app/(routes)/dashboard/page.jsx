@@ -7,7 +7,7 @@ import { db } from '@/utils/dbConfig';
 import { desc, eq, getTableColumns, sql } from 'drizzle-orm';
 import { Budgets, Expenses } from '@/utils/schema';
 import BarChartDashboard from './_components/BarChartDashboard';
-import BudgetItem from './budgets/_components/BudgetItem';
+import BudgetItem from './budgets/components/BudgetItem';
 import ExpenseListTable from './expenses/_components/ExpenseListTable';
 
 function dashboard() {
