@@ -10,6 +10,7 @@ import {
 import { Geist, Geist_Mono, Outfit } from "next/font/google";
 import "./globals.css";
 import { Toaster } from '@/components/ui/sonner';
+import { ThemeProvider } from '@/components/theme-provider';
 
 
 // Load fonts
@@ -42,7 +43,14 @@ export default function RootLayout({ children }) {
         className={`${outfit.variable} ${geistSans.variable} ${geistMono.variable} antialiased`}
       >
         <Toaster />
-        {children}
+         <ThemeProvider
+            attribute="class"
+            defaultTheme="light"
+            enableSystem
+            disableTransitionOnChange
+          >
+            {children}
+          </ThemeProvider>
       </body>
     </html>
     </ClerkProvider>
